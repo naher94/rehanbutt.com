@@ -11,7 +11,7 @@ collapsed: false
 
 <!-- year|poster|title — year leads so `sort` keys on it; `reverse` puts newest
      first, so rows can be added in any order. Alt text is derived from the title. -->
-{% assign film-list = "(2025|zootopia2-poster.jpg|Zootopia 2),(2024|moana2-poster.jpg|Moana 2),(2023|wish-poster.jpg|Wish)" | remove: "(" | remove: ")" | split: ',' | sort | reverse %}
+{% assign film-list = "(2026|hexed-poster.jpg|Hexed),(2025|zootopia2-poster.jpg|Zootopia 2),(2024|moana2-poster.jpg|Moana 2),(2023|wish-poster.jpg|Wish)" | remove: "(" | remove: ")" | split: ',' | sort | reverse %}
 <p class="film-credit-label">Credited Projects</p>
 <div class="film-credit-container">
   {% for film in film-list %}
